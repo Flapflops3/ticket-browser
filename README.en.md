@@ -24,3 +24,5 @@ In `tickets/ticket_client.py`, `validate_config` checks inputs; `Concert` manage
 `tests/test_tickets.py` checks the example configuration, invalid indices and the manual-review boundary. Run it with `python -m unittest discover -s tests -v`.
 
 Website selectors can change, and the current live workflow has not been verified. No ticket-purchase success rate is claimed. The original script references [Entromorgan/Autoticket](https://github.com/Entromorgan/Autoticket); see [NOTICE.md](NOTICE.md).
+
+<p align="right"><a href="https://github.com/Flapflops3"><img src="./.github/flapflops-signature.png" width="128" alt="Flapflops"></a></p>

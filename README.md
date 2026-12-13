@@ -24,3 +24,5 @@ python tickets/ticket_client.py --config config.local.json --live
 `tests/test_tickets.py` 验证配置示例、非法序号和手动核对边界。运行 `python -m unittest discover -s tests -v` 即可执行离线测试。
 
 网站选择器具有时效性，当前线上流程未验证。这个项目不承诺购票成功率。原脚本参考 [Entromorgan/Autoticket](https://github.com/Entromorgan/Autoticket)，来源信息见 [NOTICE.md](NOTICE.md)。
+
+<p align="right"><a href="https://github.com/Flapflops3"><img src="./.github/flapflops-signature.png" width="128" alt="Flapflops"></a></p>
