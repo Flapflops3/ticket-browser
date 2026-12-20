@@ -1,6 +1,6 @@
-# Ticket Browser
+<p align="center"><strong>简体中文</strong>　·　<a href="README.ja.md">日本語</a>　·　<a href="README.md">English</a></p>
 
-[English](README.en.md)
+# Ticket Browser
 
 这个脚本围绕“页面状态变化后，下一步该做什么”展开：识别登录状态，按优先级选择场次和票档，再把订单核对交给用户。它用于学习 Selenium 元素定位、等待条件和流程控制；当前默认入口是离线配置检查。
 

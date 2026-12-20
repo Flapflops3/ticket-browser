@@ -1,6 +1,6 @@
-# Ticket Browser
+<p align="center"><a href="README.zh-CN.md">简体中文</a>　·　<a href="README.ja.md">日本語</a>　·　<a href="README.md">English</a></p>
 
-[Chinese edition](README.zh-CN.md)
+# Ticket Browser
 
 This script explores a state-driven browser workflow: recognize login status, select a session and price tier by priority, then leave order review to the user. Its purpose is to study Selenium locators, wait conditions and flow control. The default entry point performs an offline configuration check.
 

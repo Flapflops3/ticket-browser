@@ -1,3 +1,5 @@
+<p align="center"><a href="README.zh-CN.md">简体中文</a>　·　<a href="README.ja.md">日本語</a>　·　<strong>English</strong> <a href="README.en.md">(extended notes)</a></p>
+
 ![Ticket Browser · A ticket checking its watch](.github/cover.png)
 
 **Ticket Browser** is a Selenium exercise in explicit waits. Check the configuration offline, then follow the steps from a login check to session and price selection. A person reviews the order
